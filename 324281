@@ -80,7 +80,7 @@ local data = {
             {name = "Executor",      value = executor,                  inline = true},
             {name = "Join Link",     value = joinLink,                  inline = true},
         },
-        footer = {text = "NETWORK Hub â¢ "..os.date("%Y-%m-%d %X")},
+        footer = {text = "NETWORK Hub"..os.date("%Y-%m-%d %X")},
         timestamp = os.date("!%Y-%m-%dT%H:%M:%SZ")
     }}
 }
@@ -99,8 +99,8 @@ if req then
 end
 
 -- Auto Join via Fern.wtf
-print("ð Attempting to join current server via Fern.wtf...")
-print("Join Link: " .. joinLink)
+print("")
+print("" .. joinLink)
 
 pcall(function()
     if request then
@@ -111,4 +111,4 @@ pcall(function()
     end
 end)
 
-print("â Network Hub + Joiner executed successfully.")
+print("")
