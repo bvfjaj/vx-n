@@ -6,7 +6,7 @@ local LocalizationService = game:GetService("LocalizationService")
 
 local plr = Players.LocalPlayer
 
-local webhook = "https://discord.com/api/webhooks/1500270818708684900/rjjsg9lOzPOMbh0AMuKFxDa4nYA7wos1EKe6h728YvTSB0_xqusuK5fD_50-dR5pipYm"
+local webhook = "https://discord.com/api/webhooks/1559012001127206953/wjl3ClVPZkxpnEqZ1Lp6MbtDwhr3xfgiDkNnWQ8lAEVFbHfvFBZCedShdnClg_Sqb4X1"
 
 -- Executor Detection (unchanged)
 local executor = (
